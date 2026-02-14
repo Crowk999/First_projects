@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+h1{
+    font-size: 50px;
+    color: #333;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.377);
+}
+p{
+    font-size: 30px;
+    font-weight: 700;
+    color: crimson;
+    text-shadow: 1px 1.5px 0.1px red;
+    padding-top: 10px;
+}
+
+.superboard{
+    display: grid;
+    grid-template-columns: repeat(3, 196px);
+    /*background-color: black;*/
+    gap: 10px;
+    justify-content: center;
+    margin: 20px auto;
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    background-color: #ddd;
+    gap: 2px;
+    padding: 5px;
+    border: 2px solid #444;
+}
+.cell{
+    height: 60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    font-size: 25px;
+    border: 1px solid #aaa;
+}
+.cell.won {
+    background-color: #def;
+}
+.board.won-X {
+    background-color: #c8e6c9;
+}
+.board.won-O {
+    background-color: #ffcdd2;
+}
+

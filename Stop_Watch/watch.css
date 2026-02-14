@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: blue;
+}
+h1{
+    font-size: 60px;
+    font-weight: 600;
+    text-align: center;
+    color: yellow;
+    padding-bottom: 50px;
+}
+.main{
+    height: 400px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+    border-radius: 15px;
+    border: none;
+    position: relative;
+    top: 60px;
+    left: 25%;
+}
+.count{
+    height: auto;
+    width: auto;
+    display: flex;
+    position: relative;
+    top: -120px;
+    left: 180px;  
+
+}
+.time{
+    background-color: gray;
+    margin-right: 20px;
+    width: 110px;
+    height: 60px;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: yellow;
+}
+.fun{
+    height: auto;
+    width: auto;
+    position: relative;
+    right: 25%;
+    top: 15px;
+
+}
+.btn{
+    width: 150px;
+    height: 70px;
+    text-align: center;
+    font-size: 35px;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+.start{
+    background-color: blueviolet;
+    color: black;
+}
+.stop{
+    background-color: brown;
+}
+.reset{
+    background-color: aqua;
+    position: relative;
+    top: 30px;
+    left: 80px;
+}
+.btn:hover{
+    box-shadow: 0 1px 20px green;
+}
+.btn:focus{
+    color: antiquewhite;
+}
+.reset:focus{
+    color: black;
+}
+

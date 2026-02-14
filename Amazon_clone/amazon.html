@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAZON-Clone</title>
+    <link rel="stylesheet" href="amazon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <!-- see if header is used the nav bar will stick only in header area and making header sticky will lead another div also to stick
+     so i have commented the header. Solution can be to take that another div out and make header sticky but I did not choosed it.-->
+    <!--<header>--< 
+        <!-- for some icon font awesome is used free ones-->
+        <div class="navbar">
+            <div class="nav-logo borderr"> <!-- this is the logo area-->
+                <div class="logo"></div>
+            </div>
+
+            <div class="location borderr"> <!-- this is to show delivery location-->
+                <p class="font-fir">Deliver to</p>
+                <div class="nepal">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="font-sec">NEPAL</p>
+                </div>
+            </div>
+
+            <div class="nav-search"> <!-- this is to search or choose items-->
+                <select  id="search">
+                    <option>All</option> <!-- this is for list to choose and change-->
+                    <option>Boys</option>
+                    <option value="2">Girls</option>
+                    <option value="3">Men</option>
+                    <option value="4">Luffy</option>
+                </select>
+                <input placeholder="Search Amazon" id="input"> <!-- this is input annd search box-->
+                <div id="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div> <!-- this is search-->
+            </div>
+
+            <div class="sign-in borderr"> <!-- this is to sign in-->
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-second">Account & Lists</p>
+            </div>
+
+            <div class="order borderr"> <!-- this is for order and return second last part-->
+                <p><span>Return</span></p>
+                <p class="nav-second">& Order</p>
+            </div>
+
+            <div class="cart borderr"> <!-- this is for cart to buy at last-->
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </div>
+        </div>
+
+        <!-- this the place for pannel one before the hero section-->
+        <div class="pannel">
+            <div class="all">
+                <i class="fa-solid fa-bars"></i> <!-- this is for first one with bar-->
+                All
+            </div>
+
+            <div class="pannel-opn"> <!-- this is for all categories -->
+                <p>MX Player</p>
+                <P>Books</P>
+                <P>Prime</P>
+                <p>Clothes</p>
+                <P>Mobiles</P>
+                <P>Sells</P>
+                <P>Discount</P>
+                <p>Fashion</p>
+            </div>
+
+            <div class="deals">
+                Best Selling <!-- this is for first part-->
+            </div>
+        </div>
+    <!--</header>-->
+
+    <!-- this a main also called hero section-->
+    <div class="hero-section">
+        <div class="hero-message">
+            Your are most welcome to shop in Amazon. <a href="#"> Click here to shop in Amazon.np</a>
+           
+        </div>
+    </div>
+
+    <!-- this is the area to shop items-->
+    <div class="shop-section">
+        <div class="box"> 
+            <div class="box-content">
+            <h2>Fashion and Clothes</h2>
+            <div class="box-img" style="background-image: url('box1_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2>Health and Personal Care</h2>
+            <div class="box-img" style="background-image: url('box2_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2>Furniture</h2>
+            <div class="box-img" style="background-image: url('box3_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2>Smart Phones</h2>
+            <div class="box-img" style="background-image: url('box4_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box"> 
+            <div class="box-content">
+            <h2>Cosmatics</h2>
+            <div class="box-img" style="background-image: url('box5_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2>Pets Care</h2>
+            <div class="box-img" style="background-image: url('box6_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2> Toys and Fun</h2>
+            <div class="box-img" style="background-image: url('box7_image.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+        <div class="box">
+            <div class="box-content">
+            <h2>Ore Wa Monkey D Luffy</h2>
+            <div class="box-img" style="background-image: url('luffy.jpg');"> </div>
+            <a href="#">See more</a>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="panel-1">
+            <a href="#">Back to Top</a>
+        </div>
+        <div class="panel-2">
+            <ul>
+                <p>Get to Know us</p>
+                <a href="#">Careers</a>
+                <a href="#">Blogs</a>
+                <a href="#">About us</a>
+                <a href="#">Investor Relation</a>
+                <a href="#">Amaxon.np</a>
+            </ul>
+            <ul>
+                <p>Connect with Us</p>
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">X</a>
+            </ul>
+            <ul>
+                <P>Make Money with Us</P>
+                <a href="#">Business</a>
+                <a href="#">Selling</a>
+                <a href="#">Manufacture</a>
+                <a href="#">Cloud Hosting</a>
+                <a href="#">Content Creation</a>
+                <a href="#">Shiping</a>
+                <a href="#">Delivery</a>               
+            </ul>
+        </div>
+        <div class="panel-3">
+            <div class="logo"></div>
+        </div>
+    </footer>
+    
+
+
+
+
+
+</body>
+</html>

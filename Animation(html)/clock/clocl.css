@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    height: 300px;
+    width: 300px;
+    border: 25px solid blue;
+    box-shadow: -5px 5px 0 red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.center{
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    border-radius: 50%;
+    position: relative;
+    
+}
+.center::after{
+    content: ' ';
+    height: 8px;
+    width: 100px;
+    background-color: black;
+    position: absolute;
+    left: 10px;
+    top: 22%;
+    border-radius: 0 4px 4px 0;
+    transform-origin: left center;
+    animation: rotate 30s linear infinite;
+    z-index: -30;
+    box-shadow: 5px 0 16px black;
+}
+.center::before{
+    content: ' ';
+    height: 8px;
+    width: 130px;
+    background-color: black;
+    box-shadow: 0px 5px 16px black;
+    position: absolute;
+    right: 10px;
+    top: 22%;
+    border-radius: 4px 0 0 4px;
+    transform-origin: right center;
+    animation: rotate 5s linear infinite;
+    z-index: -10;
+}
+@keyframes rotate{
+    0%{
+        transform:rotate(0deg) ;  
+    }
+    100%{
+         transform:rotate(360deg);
+    }
+}

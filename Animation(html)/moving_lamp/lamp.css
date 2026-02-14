@@ -1,0 +1,52 @@
+body{
+    background-color: #1e1e2f;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lamp_container{
+    position: relative;
+    text-align: center;
+}
+.lamp_base{
+    background-color: #555;
+    height: 20px;
+    width: 60px;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+.lamp_stand{
+    background-color: #999;
+    height: 100px;
+    width: 8px;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+.lamp_head{
+    height: 100px;
+    width: 50px;
+    background-color: #ffc;
+    margin: 0 auto;
+    border-radius: 50% 50% 0 0;
+    box-shadow: 0 0 5px rgba(255,255,150,0.6);
+}
+.lamp_head.on{
+    box-shadow: 0 30px 100px rgba(255,255,150,0.6);
+}
+.btn{
+    height: 25px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    margin: 10px 0 0 0;
+    background-color: #99999966;
+    color: rgba(255, 255, 0, 0.91);
+    font-size: large;
+    font-weight: 600;
+    
+}
+.btn:hover{
+    box-shadow: 0 0 10px red;
+}

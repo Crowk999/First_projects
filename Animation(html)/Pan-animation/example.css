@@ -1,0 +1,85 @@
+.main{
+    width: 100%;
+    height: 45em;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loader{
+    width: 60px;
+    height: 60px;
+    margin-top: -54px;
+    margin-right: -100px;
+    border-radius: 50%;
+    z-index: -1;
+    border:10px solid transparent;
+    border-bottom: 10px solid red;
+    animation: spin 2s linear infinite;
+}
+@keyframes spin {
+    0% {
+        transform: rotate(0deg) translateY(0);
+    }
+    50% {
+        transform: rotate(180deg) translateY(15px);
+    }
+    100% {
+        transform: rotate(360deg) translateY(5px);
+    }
+}
+
+.body{
+    height: 2em;
+    width: 10em;
+    background:linear-gradient(to right, blue,rgba(106, 0, 255, 0.923)) ;
+    border-bottom-right-radius: 28px;
+    border-bottom-left-radius: 28px;   
+}
+.container{
+    display: flex;
+    animation: pan 2s ease infinite;
+}
+.handle{
+    height: 14px;
+    width: 100px;
+    background:linear-gradient(to right,rgba(76, 0, 255, 0.841),blue);
+    border-radius: 10px;
+}
+.shadow{
+    height: 14px;
+    width: 110px;
+   background: linear-gradient(to right, gray,rgba(128, 128, 128, 0.859),rgba(128, 128, 128, 0.662));
+    margin-top: 100px;
+    margin-left: -234px;
+    border-radius: 10px;
+    animation: shadow 2s ease-in-out infinite;
+}
+@keyframes pan{
+    0%{
+        transform: rotate(0deg);
+        transform-origin: top right;   
+    }
+    10%{
+        transform: rotate(-2deg);
+        transform-origin: top right;
+    }
+    50%{
+        transform: rotate(15deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+@keyframes shadow{
+    0%{
+        width: 100px;
+    }
+    50%{
+        width: 110px;
+        left:20px
+    }
+   100%{
+        width: 100px;
+    }
+}

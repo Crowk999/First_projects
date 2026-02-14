@@ -1,0 +1,72 @@
+html,body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body{  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.main{
+    height: 70px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30%;
+    background-color: black;
+    color: red;
+    font-size: 25px;
+    margin-left: 80px;
+    animation: border 0.5s linear infinite;
+}
+.btn-1{
+    --border1:red;
+    --border2:green;
+    --hover-bg:#03e9f4;
+    color: red;
+}
+.btn-2{
+    --border1: #3B060A;
+    --border2: #C83F12;
+    --hover-bg: /*#FF00FF*/ #FFD700;
+    color: green;
+}
+.btn-3{
+    --border1: white;
+    --border2:gray;
+    --hover-bg:#00FF00 ;
+    color: aliceblue;
+}
+@keyframes border{
+    0%{
+        border-bottom: 4px solid var(--border1);
+    }
+    25%{
+        border-left: 4px solid var(--border1);
+    }
+    75%{
+        border-top: 4px solid var(--border1) ;
+    }
+    100%{
+        border-right: 4px solid var(--border1);
+    }
+}
+.main:hover{
+    animation: normal;
+   background-color:var(--hover-bg);
+    border: 2px solid transparent;  
+    box-shadow: 0 0 5px var(--hover-bg),
+                0 0 25px var(--hover-bg),
+                0 0 50px var(--hover-bg),
+                0 0 100px var(--hover-bg),
+                0 0 200px var(--hover-bg),
+                0 0 300px var(--hover-bg);
+    -webkit-box-reflect: below 2px linear-gradient(transparent, #0005);
+    color: black; 
+    border-radius: 0%;
+}
